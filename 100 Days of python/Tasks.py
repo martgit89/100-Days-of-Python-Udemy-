@@ -1,0 +1,5 @@
+len("Hello")
+print(type(123))
+print(type("abc"))
+print(type(4.56))
+print(type(True))
